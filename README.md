@@ -1,6 +1,6 @@
 # SColor v2 | A Real-Time Game Notation System
 
-This is the second version of **SColor**. The first version is still available [here](https://github.com/angeloskarelias/SColor).
+This is the second version of **SColor**. The first version is still available [here](https://github.com/angeloskarelias/SColor/tree/main/SColor%20v1).
 
 ## Equipment
 
@@ -135,4 +135,4 @@ The program is designed to be easily configured for any type of ensemble, while 
 
 This program is free software: you may redistribute it and/or modify it under the terms of the **GNU General Public License** as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
-See the **LICENCE** file for the full text of the GNU General Public License [here](LICENCE.txt).
+See the **LICENSE** file for the full text of the GNU General Public License [here](LICENSE).
